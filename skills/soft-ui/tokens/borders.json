@@ -1,0 +1,21 @@
+{
+  "$name": "soft-ui/borders",
+  "$description": "Border radius and border styles. Generous radius (8-16px) for warm approachability. Borders are minimal — prefer bg-color separation.",
+  "radius": {
+    "none": { "$value": "0px", "$type": "dimension" },
+    "sm": { "$value": "6px", "$type": "dimension", "$description": "Small badges, tiny elements" },
+    "md": { "$value": "8px", "$type": "dimension", "$description": "Buttons, inputs, badges — the interactive default" },
+    "lg": { "$value": "12px", "$type": "dimension", "$description": "Cards, dropdowns, modals — the container default" },
+    "xl": { "$value": "16px", "$type": "dimension", "$description": "Large containers, auth cards, feature sections" },
+    "2xl": { "$value": "24px", "$type": "dimension", "$description": "Hero cards, pill-shaped inputs (like chat composers)" },
+    "full": { "$value": "9999px", "$type": "dimension", "$description": "Avatars, status dots, pill tags, toggle tracks" }
+  },
+  "width": {
+    "default": { "$value": "1px", "$type": "dimension" },
+    "thick": { "$value": "2px", "$type": "dimension" }
+  },
+  "style": {
+    "default": "solid"
+  },
+  "philosophy": "Borders are a last resort. Prefer separating elements with background color shifts (bg-bg-secondary, bg-bg-tertiary). When borders are needed, use low-opacity: border-border/30 or border-border/50."
+}

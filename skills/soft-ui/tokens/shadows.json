@@ -1,0 +1,35 @@
+{
+  "$name": "soft-ui/shadows",
+  "$description": "Near-zero elevation system. Flat hierarchy — depth through background layering, not shadows.",
+  "shadow": {
+    "xs": {
+      "$value": "0 1px 2px 0 rgba(0, 0, 0, 0.03)",
+      "$type": "shadow",
+      "$description": "Barely visible hint. Rarely used."
+    },
+    "sm": {
+      "$value": "0 1px 3px 0 rgba(0, 0, 0, 0.04)",
+      "$type": "shadow",
+      "$description": "Subtle lift for dropdowns, tooltips"
+    },
+    "md": {
+      "$value": "0 2px 8px 0 rgba(0, 0, 0, 0.06)",
+      "$type": "shadow",
+      "$description": "Modals, floating panels"
+    },
+    "lg": {
+      "$value": "0 4px 16px 0 rgba(0, 0, 0, 0.08)",
+      "$type": "shadow",
+      "$description": "Command palette, large overlays"
+    }
+  },
+  "dark": {
+    "$description": "In dark mode, shadows are nearly invisible. Background layering handles all elevation.",
+    "shadow": {
+      "xs": { "$value": "0 1px 2px 0 rgba(0, 0, 0, 0.08)", "$type": "shadow" },
+      "sm": { "$value": "0 1px 3px 0 rgba(0, 0, 0, 0.12)", "$type": "shadow" },
+      "md": { "$value": "0 2px 8px 0 rgba(0, 0, 0, 0.16)", "$type": "shadow" },
+      "lg": { "$value": "0 4px 16px 0 rgba(0, 0, 0, 0.20)", "$type": "shadow" }
+    }
+  }
+}

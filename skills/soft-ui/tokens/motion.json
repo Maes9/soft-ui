@@ -1,0 +1,22 @@
+{
+  "$name": "soft-ui/motion",
+  "$description": "Animation durations and easing. Slow and smooth — gentle, organic transitions.",
+  "duration": {
+    "instant": { "$value": "100ms", "$type": "duration", "$description": "Hover color changes, focus rings — slightly slower for gentler feel" },
+    "fast": { "$value": "200ms", "$type": "duration", "$description": "Tooltips, dropdown open/close, button press" },
+    "normal": { "$value": "300ms", "$type": "duration", "$description": "Sidebar collapse, modal open, tab switch" },
+    "slow": { "$value": "400ms", "$type": "duration", "$description": "Page transitions, accordion expand, drawer slide" }
+  },
+  "easing": {
+    "default": { "$value": "cubic-bezier(0.4, 0, 0.2, 1)", "$type": "cubicBezier", "$description": "General purpose — smooth deceleration" },
+    "in": { "$value": "cubic-bezier(0.4, 0, 1, 1)", "$type": "cubicBezier", "$description": "Elements exiting view" },
+    "out": { "$value": "cubic-bezier(0, 0, 0.2, 1)", "$type": "cubicBezier", "$description": "Elements entering view" },
+    "spring": { "$value": "cubic-bezier(0.22, 1, 0.36, 1)", "$type": "cubicBezier", "$description": "Popovers, command palette — gentle overshoot" }
+  },
+  "rules": {
+    "reducedMotion": "Always wrap animations in @media (prefers-reduced-motion: no-preference). Disable all motion when user prefers reduced motion.",
+    "transforms": "Prefer transform and opacity for animations — they are GPU-accelerated and don't trigger layout reflow.",
+    "noDecoration": "Never add motion purely for decoration. Every animation must serve a functional purpose: indicating state change, guiding attention, or providing spatial context.",
+    "gentleness": "Transitions should feel organic and unhurried. Avoid snappy or abrupt motion — the interface should breathe."
+  }
+}
